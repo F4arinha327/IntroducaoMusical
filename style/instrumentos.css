@@ -1,0 +1,39 @@
+.instrumento figure img{
+    width: 300px;
+    height: 200px;
+    background-color: #333;
+    border: 2px dashed #D4AF37;
+    border-radius: 10px;
+    display: block;
+}
+.instrumento{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.instrumento p{
+    color: #F8F4E3;
+    line-height: 1.7;
+}
+figcaption{
+    color: #D4AF37;
+    text-align: center;
+    margin-top: 10px;
+}
+@media (max-width: 767px){
+    .instrumento{
+        flex-direction: column;
+        text-align: center;
+    }
+    .instrumento figure img{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+}
+@media (min-width: 992px){
+    .instrumento figure img{
+        width: 350px;
+        height: 230px;
+    }
+}

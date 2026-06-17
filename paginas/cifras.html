@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cifras</title>
+    <link rel="shortcut icon" href="../imagens/Favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/cifras.css">
+</head>
+<body>
+    <header>
+        <figure>
+            <img src="../imagens/Logo.png" alt="Logo" title="Clave de Sol">
+        </figure>
+        <h1>Introdução Musical</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Página inicial</a></li>
+                <li class="dropdown">
+                    <a href="#">Conceitos ▼</a>
+
+                    <ul class="submenu">
+                        <li><a href="../paginas/instrumentos.html">Instrumentos</a></li>
+                        <li><a href="../paginas/partituras.html">Partituras</a></li>
+                        <li><a href="../paginas/cifras.html">Cifras</a></li>
+                    </ul>
+                </li>   
+            <li><a href="../paginas/contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="introducao">
+            <h2>Cifras e Notação Anglo-Saxônica</h2>
+
+            <p> Além da nomenclatura tradicional utilizada no Brasil (Dó, Ré, Mi, Fá, Sol, Lá e Si), existe um sistema internacional que representa as notas musicais por letras. Esse sistema é conhecido como notação anglo-saxônica e é amplamente utilizado em cifras, partituras e materiais musicais ao redor do mundo.</p>
+        </section>
+        <br>
+        <section class="topico">
+            <h2>Correspondência entre Notas e Letras</h2>
+
+            <p>Na notação anglo-saxônica, cada nota musical recebe uma letra específica. Essa representação facilita a comunicação entre músicos de diferentes países.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nota Musical</th>
+                        <th>Letra</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dó</td>
+                        <td>C</td>
+                    </tr>
+                    <tr>
+                        <td>Ré</td>
+                        <td>D</td>
+                    </tr>
+                    <tr>
+                        <td>Mi</td>
+                        <td>E</td>
+                    </tr>
+                    <tr>
+                        <td>Fá</td>
+                        <td>F</td>
+                    </tr>
+                    <tr>
+                        <td>Sol</td>
+                        <td>G</td>
+                    </tr>
+                    <tr>
+                        <td>Lá</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Si</td>
+                        <td>B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="topico">
+            <h2>Onde essa notação é utilizada?</h2>
+
+            <p> A notação anglo-saxônica é encontrada principalmente em cifras musicais. Ao invés de escrever os nomes das notas por extenso, utilizam-se letras para representar cada uma delas. </p>
+
+            <p>Nas cifras, existem muitos mais detalhes do que apenas a nota musical natural. Então a notação anglo-saxônica permite uma representação mais simples e universal.</p>
+        </section>  
+        <section class="topico">
+            <h2>Dinâmica</h2>
+
+            <p>Vamos testar se você aprendeu a notação anglo-saxônica.</p>
+            <button onclick="gerarNota()">Gerar Nota Aleatória</button>
+
+            <h2 id="aleatorio">?</h2>
+            <label for="resposta">Qual a nota correspondente à letra acima? </label>
+    
+            <input type="text" id="resposta" placeholder="do, re, mi, fa, sol, la ou si">
+            <button onclick="verificarResposta()">Verificar Resposta</button>
+            <p id="resultado"></p>
+        </section>
+    </main>
+    <footer>
+        <p>Introdução Musical © 2026</p>
+        <address>Desenvolvido por Gustavo Henrique</address>
+    </footer>
+    <script src="../javascript/cifra.js"></script>
+</body>
+</html>

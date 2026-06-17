@@ -1,0 +1,77 @@
+.topico figure img{
+    width: 500px;
+    height: 220px;
+    background-color: #333;
+    border: 2px dashed #D4AF37;
+    border-radius: 10px;
+    display: block;
+}
+.topico{
+    background-color: #242424;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+}
+
+.topico h2{
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.topico p{
+    color: #F8F4E3;
+    line-height: 1.8;
+}
+.conteudo{
+    background-color: #181818;
+}
+.armaduras{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.armaduras figure{
+    text-align: center;
+}
+.armaduras img{
+    width: 320px;
+    height: 180px;
+    background-color: #333;
+    border: 2px dashed #D4AF37;
+    border-radius: 10px;
+    display: block;
+}
+figcaption{
+    text-align: center;
+    color: #D4AF37;
+    margin-top: 10px;
+}
+
+@media (max-width: 767px){
+    .topico figure img{
+        width: 100%;
+        height: auto;
+    }
+    .armaduras{
+        flex-direction: column;
+        align-items: center;
+    }
+    .armaduras img{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+}
+@media (min-width: 992px){
+    .topico figure img{
+        width: 600px;
+        height: 260px;
+    }
+    .armaduras img{
+        width: 400px;
+        height: 220px;
+    }
+}
